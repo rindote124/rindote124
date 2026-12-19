@@ -3,7 +3,7 @@
 Undergraduate student in Brazil focused on **Software Engineering**, **Image Processing**, and **Machine Learning / Deep Learning** applied to computer vision and cybersecurity.
 
 - 🎓 **Education:** `TODO: Add your exact degree name` — **University of São Paulo (USP)** (`TODO: expected graduation year`)
-- 🔬 **Undergraduate Research:** Biomedical Image Processing (**IFSC-USP**) & Adversarial/Federated Deep Learning for UAV Security
+- 🔬 **Undergraduate Research:** Biomedical Image Processing (**IFSC-USP**) & Adversarial/Federated Deep Learning for UAV Security (**ICMC-USP**)
 - 💻 **Core Languages:** Python, C, C++, TypeScript
 - 🌐 **Contact:** [LinkedIn](https://linkedin.com/in/TODO-your-linkedin) • [Email](mailto:TODO-your-email@usp.br)
 
@@ -28,8 +28,8 @@ Academic research projects developed during my undergraduate studies.
 
 | Repository | Research Area | Institution / Focus | Visibility |
 | :--- | :--- | :--- | :--- |
-| [**ic-processamento-imagens**](https://github.com/rindote124/ic-processamento-imagens) | Biomedical Image Processing & Feature Extraction | **IFSC-USP** — Morphological, texture (GLCM, LBP, Shannon entropy), and frequency-domain (FFT2D, NUFFT) feature extraction on smartphone fluorescence images of skin lesions (*FLUO-SC* dataset: Melanoma vs. Nevus). | 🔒 Private |
-| [**ic-vants-seguranca-ml**](https://github.com/rindote124/ic-vants-seguranca-ml) | Adversarial & Federated ML/DL for UAV Cybersecurity | **USP** — Detection of **spoofing** and **jamming** attacks on UAVs using Stacking Ensembles, Deep Neural Networks (`MLP`, `CNN`, `RNN`, `GRU`, `LSTM`), Adversarial Training (`FGSM`, `PGD`), and Federated Learning (`FedAvg`, `FedProx`, `SCAFFOLD`). | 🔒 Private |
+| [**ic-processamento-imagens**](https://github.com/rindote124/ic-processamento-imagens) | Biomedical Image Processing & Feature Extraction | **IFSC-USP** *(Advisor: Prof. Dr. Sebastião Pratavieira)* — Morphological, texture (GLCM, LBP, Shannon entropy), and frequency-domain (FFT2D, NUFFT) feature extraction on smartphone fluorescence images of skin lesions (*FLUO-SC* dataset: Melanoma vs. Nevus). | 🔒 Private |
+| [**ic-vants-seguranca-ml**](https://github.com/rindote124/ic-vants-seguranca-ml) | Adversarial & Federated ML/DL for UAV Cybersecurity | **ICMC-USP** *(Advisor: Prof. Dr. Kalinka R. L. J. Castelo Branco)* — Detection of **GPS Jamming** and **GPS Spoofing** attacks on UAVs using Stacking Ensembles, Deep Neural Networks (`MLP`, `CNN`, `RNN`, `GRU`, `LSTM`), Adversarial Training (`FGSM`, `PGD`), and Federated Learning (`FedAvg`, `FedProx`, `SCAFFOLD`). | 🔒 Private |
 
 ---
 

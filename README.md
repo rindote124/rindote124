@@ -2,7 +2,7 @@
 
 # Leonardo Mendes
 
-**Undergraduate Student & Researcher at the University of São Paulo (USP), Brazil** —  
+**Undergraduate Student & Researcher at the University of São Paulo (USP), Brazil** 
 Driven by curiosity and grounded in research, I turn complex technical problems into practical, revenue-minded software and AI systems.
 
 ## 🔬 Research

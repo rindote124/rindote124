@@ -1,40 +1,37 @@
-# Hi, I'm Leonardo Mendes 👋
+> 🇧🇷 [Versão em Português](./README.pt-BR.md)
 
-Undergraduate student in Brazil focused on **Software Engineering**, **Image Processing**, and **Machine Learning / Deep Learning** applied to computer vision and cybersecurity.
+# Leonardo Mendes
 
-- 🎓 **Education:** `TODO: Add your exact degree name` — **University of São Paulo (USP)** (`TODO: expected graduation year`)
-- 🔬 **Undergraduate Research:** Biomedical Image Processing (**IFSC-USP**) & Adversarial/Federated Deep Learning for UAV Security (**ICMC-USP**)
-- 💻 **Core Languages:** Python, C, C++, TypeScript
-- 🌐 **Contact:** [LinkedIn](https://linkedin.com/in/TODO-your-linkedin) • [Email](mailto:TODO-your-email@usp.br)
+**Undergraduate Student & Researcher at the University of São Paulo (USP), Brazil** — transitioning to Information Systems (`TODO: expected graduation year`).  
+Driven by curiosity and grounded in research, I turn complex technical problems into practical, revenue-minded software and AI systems.
 
----
+🎯 Seeking **remote international internships starting late 2027** (Banking & Big Tech) as an **AI Engineer**, **Software Engineer**, or **Forward Deployed Engineer**.
 
-## 🚀 Portfolio
+## 🔬 Research
 
-Showcasing software engineering applications and end-to-end projects.
+- **Fluorescence Skin Lesion Image Processing ([IFSC-USP](https://github.com/rindote124/ic-processamento-imagens), Prof. Sebastião Pratavieira):** Distinguishing melanoma from benign nevi in smartphone fluorescence images (*FLUO-SC* dataset) → built mask-guided preprocessing (2D Tukey windowing + 7 thresholding methods) and extracted 9 descriptors across morphology, texture (GLCM, 24-neighbor LBP, Shannon entropy), and frequency (`FFT2D`, `FINUFFT`). *(Ongoing unpublished research — private repo)*
+- **Adversarial & Federated Learning for UAV Cybersecurity ([ICMC-USP](https://github.com/rindote124/ic-vants-seguranca-ml), Prof. Kalinka Castelo Branco):** Detecting GPS jamming and 3 GPS spoofing variants in UAV telemetry → benchmarked a 5-model Stacking Ensemble and 5 neural architectures (`MLP`, `CNN`, `RNN`, `GRU`, `LSTM`) under white-box `FGSM`/`PGD` attacks across centralized Adversarial Training and 3 Federated Learning algorithms (`FedAvg`, `FedProx`, `SCAFFOLD`). *(Ongoing unpublished research — private repo)*
 
-| Project | Description | Tech Stack | Status |
+## 🚀 Featured projects
+
+| Project | What it does | Stack | Link |
 | :--- | :--- | :--- | :--- |
-| [**portfolio-site**](https://github.com/rindote124/portfolio-site) | Personal portfolio website showcasing projects, research, and academic background. | `TODO: Tech stack` | 🚧 Planned |
+| `portfolio-project-1` | `TODO: Problem solved & measurable business/user impact` | `TODO` | 🚧 Coming soon |
+| `portfolio-project-2` | `TODO: Problem solved & measurable business/user impact` | `TODO` | 🚧 Coming soon |
+| `portfolio-project-3` | `TODO: Problem solved & measurable business/user impact` | `TODO` | 🚧 Coming soon |
 
-> *Additional `portfolio-<project>` repositories will be added soon.*
+## 🧠 Problem solving
 
----
+- **[leetcode](https://github.com/rindote124/leetcode)** — Data Structures & Algorithms monorepo organized by topic with time/space complexity notes and automated progress tracking.
 
-## 🔬 Research (Undergraduate Research / IC)
+## 🛠️ Tech stack
 
-Academic research projects developed during my undergraduate studies.  
-*(Note: Research repositories are currently kept **private** while ongoing work and publications are in progress.)*
+- **Languages:** Python
+- **ML/AI:** PyTorch, TensorFlow, Keras, KerasTuner, scikit-learn, scikit-image, OpenCV
+- **Data:** NumPy, Pandas, SciPy, FINUFFT, Matplotlib, Seaborn
+- **Tools:** Jupyter Notebook, CUDA, Joblib, tqdm
 
-| Repository | Research Area | Institution / Focus | Visibility |
-| :--- | :--- | :--- | :--- |
-| [**ic-processamento-imagens**](https://github.com/rindote124/ic-processamento-imagens) | Biomedical Image Processing & Feature Extraction | **IFSC-USP** *(Advisor: Prof. Dr. Sebastião Pratavieira)* — Morphological, texture (GLCM, LBP, Shannon entropy), and frequency-domain (FFT2D, NUFFT) feature extraction on smartphone fluorescence images of skin lesions (*FLUO-SC* dataset: Melanoma vs. Nevus). | 🔒 Private |
-| [**ic-vants-seguranca-ml**](https://github.com/rindote124/ic-vants-seguranca-ml) | Adversarial & Federated ML/DL for UAV Cybersecurity | **ICMC-USP** *(Advisor: Prof. Dr. Kalinka R. L. J. Castelo Branco)* — Detection of **GPS Jamming** and **GPS Spoofing** attacks on UAVs using Stacking Ensembles, Deep Neural Networks (`MLP`, `CNN`, `RNN`, `GRU`, `LSTM`), Adversarial Training (`FGSM`, `PGD`), and Federated Learning (`FedAvg`, `FedProx`, `SCAFFOLD`). | 🔒 Private |
+## 📫 Contact
 
----
-
-## 🧠 Practice & Algorithms
-
-Continuous problem-solving, data structures, and algorithms practice.
-
-- [**leetcode**](https://github.com/rindote124/leetcode) — Structured monorepo of algorithmic problems organized by topic (Arrays, Hash Tables, Two Pointers, Dynamic Programming, Graphs), solved in **C, C++, and Python** with complexity analysis notes and automated progress tracking.
+- **LinkedIn:** [linkedin.com/in/leonardo-mendes-a880bb2b6](https://www.linkedin.com/in/leonardo-mendes-a880bb2b6/)
+- **Email:** [leomdesmaciel@gmail.com](mailto:leomdesmaciel@gmail.com)
